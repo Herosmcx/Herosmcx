@@ -2,7 +2,7 @@
 
 **13-Year-Old Cybersecurity Researcher & Security Tool Developer | Founder of BOT-R**
 
-เยาวชนไทยวัย 13 ปี ผู้พัฒนาเครื่องมือด้านความปลอดภัยทางไซเบอร์ (Security Tools) และนักวิจัยช่องโหว่ (Vulnerability Researcher) ปัจจุบันกำลังศึกษาในระบบเทียบวุฒิ **General Educational Development (GED)** และ **Department of Learning Encouragement (DOLE) สกร.**
+เยาวชนไทยวัย 13 ปี ผู้พัฒนาเครื่องมือด้านความปลอดภัยทางไซเบอร์ (Security Tools) และนักวิจัยช่องโหว่ (Vulnerability Researcher) ปัจจุบันกำลังศึกษาในระบบเทียบวุฒิ **General Educational Development (GED) "การสอบเทียบวุฒิการศึกษาระดับมัธยมปลายตามหลักสูตรของสหรัฐอเมริกา"** และ **Department of Learning Encouragement (DOLE) "สกร."**
 
 ---
 
