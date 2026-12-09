@@ -72,6 +72,7 @@
 ---
 
 ### 📫 ข้อมูลติดต่อและตัวตนออนไลน์
-* **GitHub:** [@Herosmcx](https://github.com)
+* **GitHub:** [@Herosmcx](https://github.com/Herosmcx
+)
 * **CTF Handle:** `CVExxx`
 * **Team:** BOT-R (Founder & Team Leader)
