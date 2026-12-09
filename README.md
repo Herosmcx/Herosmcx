@@ -14,6 +14,9 @@
 ---
 
 ### 🛡️ ประสบการณ์ค้นหาช่องโหว่จริง (Vulnerability Research)
+<img width="150" alt="Nanarit Inthong" src="https://github.com/user-attachments/assets/435da251-aa92-4a16-b56c-ef7302cf3976" />
+
+
 * **NASA Vulnerability Disclosure Program (VDP):** เข้าร่วมทดสอบความปลอดภัยบนระบบจริงขององค์การนาซา (NASA) ผ่านแพลตฟอร์ม **Bugcrowd**
   * ส่งรายงานทั้งหมด **8 Submissions** (ผ่านการยอมรับ **Accepted 5 รายงาน** ระดับ P5 และค้นพบช่องโหว่ระดับความรุนแรง **P3 (Duplicate)** จำนวน 1 รายงาน)
 
