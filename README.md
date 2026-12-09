@@ -84,3 +84,84 @@
 * **GitHub:** [@Herosmcx](https://github.com/Herosmcx)
 * **CTF Handle:** `CVExxx`
 * **Team:** BOT-R (Founder & Team Leader)
+
+
+---
+---
+ENG. Version
+# Nanarit "Hero" Inthong (ณณริฐทร์ อินทอง) | CVExxx
+
+**13-Year-Old Cybersecurity Researcher & Security Tool Developer | Founder of BOT-R**
+
+A 13-year-old Thai cybersecurity researcher, security tool developer, and vulnerability researcher specializing in offensive security (Red Team) and AI security. Currently pursuing high school equivalency diplomas through **General Educational Development (GED)** and the **Department of Learning Encouragement (DOLE), Thailand**.
+
+---
+
+### 🚀 Developed Tools & CTF Platforms
+* **[OWASP-Lens](https://github.com/Herosmcx/OWASP-Lens):** An automated web application vulnerability scanner and security auditing tool designed to analyze security risks based on OWASP standards.
+* **[THE-LAST-HOUR-LLM-CTF](https://github.com/Herosmcx/THE-LAST-HOUR-LLM-CTF-):** A self-developed AI security Capture The Flag (CTF) platform and challenge suite focusing on Large Language Model (LLM) security and Prompt Injection.
+
+---
+
+### 🛡️ Real-World Vulnerability Research
+* **NASA Vulnerability Disclosure Program (VDP):** Participated in authorized security testing on live systems of the National Aeronautics and Space Administration (NASA) via **Bugcrowd**.
+  * Submitted **8 Vulnerability Reports** in total, achieving **5 Accepted Submissions** (P5 Informational) and discovering **1 High-Severity/Moderate Vulnerability** rated at **P3 (Duplicate)**.
+
+---
+
+### 🏆 Capture The Flag (CTF) Achievements
+* **DropCTF:** Ranked **7th** out of **10,028** players nationwide (competing under the handle `CVExxx`).
+* **WAN LAI CTF (by DropCTF):** Ranked **22nd** out of **156** teams (competing as Team BOT-R).
+* **ARCHA CTF:** Ranked **77th** out of **300** teams.
+* **Hack the Scammer CTF 2025:** Ranked **320th** out of **900** teams.
+* **Thailand Cyber Top Talent 2026 (Junior Category):** Competed in the national qualifier round (1 of 484 high school teams nationwide), organized by the National Cyber Security Agency (NCSA).
+
+---
+
+### 🚩 Team & Leadership
+* **BOT-R CTF Team (Founder & Team Leader):** Founded and led a competitive Capture The Flag (CTF) team in national tournaments while developing internal training platforms such as **The Last Hour LLM CTF** to foster collaborative cybersecurity learning.
+
+---
+
+### 🎖️ Honors & Personal Milestones
+* **Thailand Cyber Top Talent 2025:** Honored by **Air Vice Marshal Amorn Chomchoey**, Secretary-General of the National Cyber Security Agency (NCSA), receiving a commemorative book as the youngest participant at the national event.
+* **Self-Made Achievement:** Independently earned **10,000 THB** at the **age of 13** through personal skills and initiatives to gift to his mother on her birthday.
+
+---
+
+### 📜 Certifications & Certificates
+
+👉 **[View All Certificates Gallery](https://github.com/Herosmcx/My-Certificates)**
+
+#### 🏅 CTF Competition Certificates
+* **Thailand Cyber Top Talent 2026** — Certificate of Participation in the National Qualifier Round (August 15, 2026)
+* **WAN LAI CTF** — Certificate of Participation (April 30, 2026)
+* **ARCHA CTF** — Certificate of Participation (January 10, 2026)
+* **Hack the Scammer CTF 2025** — Certificate of Participation (December 20, 2025)
+
+#### 🎓 Training & Workshop Certifications
+* **Discovery Piscine Cybersecurity (Level 7.77 / 7.77 — Max Level)** — Completed intensive hands-on cybersecurity training at **42 Bangkok (King Mongkut's Institute of Technology Ladkrabang - KMITL)** (December 6–8, 2026 / Certified December 9, 2026).
+* **Information System Readiness for the Quantum Era (2nd Executive Session)** — Completed awareness and strategic readiness training for post-quantum information systems (May 14, 2026).
+* **NCSA CTF Boot Camp & Cybersecurity Career Guidance (Online)** — Completed hands-on workshop organized by NCSA (April 25–26, 2026).
+* **Basic Cybersecurity** — Completed foundational cybersecurity training by NCSA (March 21, 2026).
+* **Beginner (Red Team)** — Completed introductory offensive security training by DropCTF (January 10, 2026).
+* **Cybersecurity 101** — Completed foundational cybersecurity course by Uncle Engineer (September 13, 2025).
+* **BU Open House 2025: “Cyber Warrior: Crack, Hack, and Secure”** — Participated in the cybersecurity workshop at Bangkok University (August 29–30, 2025).
+* **Introduction to Programming with Python** — Completed foundational Python programming course by Samsung (July 29, 2025).
+* **Cybersecurity Forensics** — Completed digital forensics training jointly organized by Panyapiwat Institute of Management (PIM) and the Ministry of Higher Education, Science, Research and Innovation (MHESI).
+
+---
+
+### 💻 Technical Skills
+* **Security Tool Development:** Web Vulnerability Scanning, Security Automation (`OWASP-Lens`)
+* **Red Team & Web Exploitation:** Penetration Testing, OWASP Top 10, CVE Analysis
+* **AI Security:** LLM Jailbreak, Prompt Injection, Safety Guardrails Testing
+* **Blue Team & Forensics:** Defensive Security, Network Traffic Analysis (`.pcap`), Data Recovery
+* **OSINT & Cryptography:** Open Source Intelligence, Geolocation, Encryption/Decryption
+
+---
+
+### 📫 Contact & Online Presence
+* **GitHub:** [@Herosmcx](https://github.com/Herosmcx)
+* **CTF Handle:** `CVExxx`
+* **Team:** BOT-R (Founder & Team Leader)
