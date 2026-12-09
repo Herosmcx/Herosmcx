@@ -1,5 +1,3 @@
-<img width="300" alt="BOT-R CTF Team Logo - ก่อตั้งโดย ณณริฐทร์ อินทอง (CVExxx)" src="https://github.com/user-attachments/assets/0a323e4f-bde8-4863-95f6-2e40baa5fa7f" />
-
 # ณณริฐทร์ อินทอง (Nanarit Inthong) | CVExxx
 
 **13-Year-Old Cybersecurity Researcher & Security Tool Developer | Founder of BOT-R**
@@ -10,16 +8,13 @@
 
 ### 🚀 เครื่องมือที่พัฒนาและสนามแข่งขัน (Developed Tools & CTF)
 * **[OWASP-Lens](https://github.com/Herosmcx/OWASP-Lens):** เครื่องมือสแกนและตรวจสอบช่องโหว่ของเว็บแอปพลิเคชัน (Web Vulnerability Scanner) พัฒนาขึ้นเพื่อช่วยวิเคราะห์ความเสี่ยงตามมาตรฐานความปลอดภัยเว็บไซต์
-* **[THE-LAST-HOUR-LLM-CTF](https://github.com/Herosmcx/THE-LAST-HOUR-LLM-CTF-
-):** ระบบการแข่งขัน Capture The Flag (CTF) ด้านความปลอดภัยของ AI (LLM Security & Prompt Injection) ที่ออกแบบโจทย์และพัฒนาแพลตฟอร์มขึ้นด้วยตนเอง
+* **[THE-LAST-HOUR-LLM-CTF](https://github.com/Herosmcx/THE-LAST-HOUR-LLM-CTF-):** ระบบการแข่งขัน Capture The Flag (CTF) ด้านความปลอดภัยของ AI (LLM Security & Prompt Injection) ที่ออกแบบโจทย์และพัฒนาแพลตฟอร์มขึ้นด้วยตนเอง
 
 ---
 
 ### 🛡️ ประสบการณ์ค้นหาช่องโหว่จริง (Vulnerability Research)
 <img width="350" alt="Nanarit Inthong" src="https://github.com/user-attachments/assets/435da251-aa92-4a16-b56c-ef7302cf3976" />
-
 <img width="350" alt="ณณริฐทร์ อินทอง" src="https://github.com/user-attachments/assets/c14c6de5-ba9d-4a03-a811-58131b7eb9e6" />
-
 
 * **NASA Vulnerability Disclosure Program (VDP):** เข้าร่วมทดสอบความปลอดภัยบนระบบจริงขององค์การนาซา (NASA) ผ่านแพลตฟอร์ม **Bugcrowd**
   * ส่งรายงานทั้งหมด **8 Submissions** (ผ่านการยอมรับ **Accepted 5 รายงาน** ระดับ P5 และค้นพบช่องโหว่ระดับความรุนแรง **P3 (Duplicate)** จำนวน 1 รายงาน)
@@ -32,6 +27,13 @@
 * **ARCHA CTF:** อันดับที่ **77** จาก **300** ทีม
 * **Hack the Scammer CTF 2025:** อันดับที่ **320** จาก **900** ทีม
 * **Thailand Cyber Top Talent 2026 (Junior Category):** เข้าร่วมการแข่งขันรอบคัดเลือกระดับประเทศ (1 ใน 484 ทีมระดับมัธยมศึกษาทั่วประเทศ) จัดโดย สกมช. (NCSA)
+
+---
+
+### 🚩 ทีมและการเป็นผู้นำ (Team & Leadership)
+<img width="240" alt="BOT-R CTF Team Logo - ก่อตั้งโดย ณณริฐทร์ อินทอง (CVExxx)" src="https://github.com/user-attachments/assets/0a323e4f-bde8-4863-95f6-2e40baa5fa7f" />
+
+* **BOT-R CTF Team (Founder & Team Leader):** ผู้ก่อตั้งและหัวหน้าทีมแข่งขัน Capture The Flag (CTF) นำทีมเข้าร่วมการแข่งขันระดับประเทศและพัฒนาแพลตฟอร์มฝึกซ้อมด้านความปลอดภัยไซเบอร์อย่าง **The Last Hour LLM CTF** เพื่อสร้างพื้นที่เรียนรู้ร่วมกันในทีม
 
 ---
 
@@ -79,7 +81,7 @@
 ---
 
 ### 📫 ข้อมูลติดต่อและตัวตนออนไลน์
-* **GitHub:** [@Herosmcx](https://github.com/Herosmcx
-)
+* **Nickname:** ฮีโร่ (Hero)
+* **GitHub:** [@Herosmcx](https://github.com/Herosmcx)
 * **CTF Handle:** `CVExxx`
 * **Team:** BOT-R (Founder & Team Leader)
