@@ -89,7 +89,7 @@
 ---
 ---
 ENG. Version
-# Nanarit "Hero" Inthong (ณณริฐทร์ อินทอง) | CVExxx
+# Nanarit Inthong (ณณริฐทร์ อินทอง) | CVExxx
 
 **13-Year-Old Cybersecurity Researcher & Security Tool Developer | Founder of BOT-R**
 
