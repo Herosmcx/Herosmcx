@@ -7,8 +7,9 @@
 ---
 
 ### 🚀 เครื่องมือที่พัฒนาและสนามแข่งขัน (Developed Tools & CTF)
-* **[OWASP-Lens](https://github.com):** เครื่องมือสแกนและตรวจสอบช่องโหว่ของเว็บแอปพลิเคชัน (Web Vulnerability Scanner) พัฒนาขึ้นเพื่อช่วยวิเคราะห์ความเสี่ยงตามมาตรฐานความปลอดภัยเว็บไซต์
-* **[THE-LAST-HOUR-LLM-CTF](https://github.com):** ระบบการแข่งขัน Capture The Flag (CTF) ด้านความปลอดภัยของ AI (LLM Security & Prompt Injection) ที่ออกแบบโจทย์และพัฒนาแพลตฟอร์มขึ้นด้วยตนเอง
+* **[OWASP-Lens](https://github.com/Herosmcx/OWASP-Lens):** เครื่องมือสแกนและตรวจสอบช่องโหว่ของเว็บแอปพลิเคชัน (Web Vulnerability Scanner) พัฒนาขึ้นเพื่อช่วยวิเคราะห์ความเสี่ยงตามมาตรฐานความปลอดภัยเว็บไซต์
+* **[THE-LAST-HOUR-LLM-CTF](https://github.com/Herosmcx/THE-LAST-HOUR-LLM-CTF-
+):** ระบบการแข่งขัน Capture The Flag (CTF) ด้านความปลอดภัยของ AI (LLM Security & Prompt Injection) ที่ออกแบบโจทย์และพัฒนาแพลตฟอร์มขึ้นด้วยตนเอง
 
 ---
 
