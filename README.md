@@ -1,6 +1,6 @@
 <img width="300" alt="BOT-R CTF Team Logo - ก่อตั้งโดย ณณริฐทร์ อินทอง (CVExxx)" src="https://github.com/user-attachments/assets/0a323e4f-bde8-4863-95f6-2e40baa5fa7f" />
 
-# ณณริฐทร์ อินทอง "ฮีโร่ | Hero" (Nanarit Inthong) | CVExxx
+# ณณริฐทร์ อินทอง (Nanarit Inthong) | CVExxx
 
 **13-Year-Old Cybersecurity Researcher & Security Tool Developer | Founder of BOT-R**
 
