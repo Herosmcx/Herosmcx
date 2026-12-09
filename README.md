@@ -17,7 +17,7 @@
 <img width="350" alt="ณณริฐทร์ อินทอง" src="https://github.com/user-attachments/assets/c14c6de5-ba9d-4a03-a811-58131b7eb9e6" />
 
 * **NASA Vulnerability Disclosure Program (VDP):** เข้าร่วมทดสอบความปลอดภัยบนระบบจริงขององค์การนาซา (NASA) ผ่านแพลตฟอร์ม **Bugcrowd**
-  * ส่งรายงานทั้งหมด **8 Submissions** (ผ่านการยอมรับ **Accepted 5 รายงาน** ระดับ P5 และค้นพบช่องโหว่ระดับความรุนแรง **P3 (Duplicate)** จำนวน 1 รายงาน)
+  * ส่งรายงานทั้งหมด **8 Submissions** (ผ่านการยอมรับ **Accepted 5 รายงาน** ในระดับ P5 และค้นพบช่องโหว่ระดับความรุนแรง **ระดับ P3 (Duplicate)** จำนวน 1 รายงาน)
 
 ---
 
@@ -81,7 +81,6 @@
 ---
 
 ### 📫 ข้อมูลติดต่อและตัวตนออนไลน์
-* **Nickname:** ฮีโร่ (Hero)
 * **GitHub:** [@Herosmcx](https://github.com/Herosmcx)
 * **CTF Handle:** `CVExxx`
 * **Team:** BOT-R (Founder & Team Leader)
