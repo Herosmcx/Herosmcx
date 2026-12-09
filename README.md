@@ -68,7 +68,8 @@
 * **BU Open House 2025: “Cyber Warrior: Crack, Hack, and Secure”** — เข้าร่วมเวิร์กชอปด้านความปลอดภัยไซเบอร์ มหาวิทยาลัยกรุงเทพ (29–30 สิงหาคม 2568)
 * **Introduction to Programming with Python** — ผ่านการอบรมพื้นฐานการเขียนโปรแกรมภาษา Python โดย Samsung (29 กรกฎาคม 2568)
 * **การพิสูจน์หลักฐานทางการรักษาความมั่นคงปลอดภัยไซเบอร์ (Cybersecurity Forensics)** — ผ่านการอบรมร่วมกับสถาบันการจัดการปัญญาภิวัฒน์ (PIM) และกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (อว.)
-
+* **Basic Cybersecurity** — ผ่านการฝึกทักษะออนไลน์ (1.30 ชั่วโมง) โดย **กรมพัฒนาฝีมือแรงงาน กระทรวงแรงงาน** (29 เมษายน 2569)
+* **หลักสูตรการรักษาความปลอดภัยไซเบอร์สำหรับผู้ปฏิบัติงานด้านเทคโนโลยี (Cybersecurity Principle for Technology Practitioners) (CS100)** — ผ่านการฝึกอบรมตามมาตรฐานอาชีพและคุณวุฒิวิชาชีพ โดย **สถาบันคุณวุฒิวิชาชีพ (องค์การมหาชน) (TPQI)** และ **สำนักงานคณะกรรมการดิจิทัลเพื่อเศรษฐกิจและสังคมแห่งชาติ (BDE)** (26 พฤษภาคม 2569)
 ---
 
 ### 💻 ทักษะและความเชี่ยวชาญ (Technical Skills)
@@ -149,6 +150,8 @@ A 13-year-old Thai cybersecurity researcher, security tool developer, and vulner
 * **BU Open House 2025: “Cyber Warrior: Crack, Hack, and Secure”** — Participated in the cybersecurity workshop at Bangkok University (August 29–30, 2025).
 * **Introduction to Programming with Python** — Completed foundational Python programming course by Samsung (July 29, 2025).
 * **Cybersecurity Forensics** — Completed digital forensics training jointly organized by Panyapiwat Institute of Management (PIM) and the Ministry of Higher Education, Science, Research and Innovation (MHESI).
+* **Basic Cybersecurity** — Completed online skills training (1.30 hours) certified by the **Department of Skill Development (DSD), Ministry of Labour, Thailand** (April 29, 2026).
+* **Cybersecurity Principle for Technology Practitioners (CS100)** — Completed competency-based training aligned with Thailand's National Occupational Standards, certified by the **Thailand Professional Qualification Institute (Public Organization) (TPQI)** and the **Office of the National Digital Economy and Society Commission (BDE)** (May 26, 2026).
 
 ---
 
