@@ -38,7 +38,9 @@
 
 ---
 
-### 📜 ใบรับรองและเกียรติบัตร (Certifications & Certificates)
+### 📜 ใบรับรองและเกียรติบัตร (Certifications & Certificates) 
+
+👉 **[คลิกเพื่อดูภาพใบประกาศนียบัตรทั้งหมด (View All Certificates Gallery)](https://github.com/Herosmcx/My-Certificates)**
 
 #### 🏅 เกียรติบัตรการแข่งขัน (CTF Competitions)
 * **Thailand Cyber Top Talent 2026** — เข้าร่วมการแข่งขันรอบคัดเลือกระดับประเทศ (15 สิงหาคม 2569)
