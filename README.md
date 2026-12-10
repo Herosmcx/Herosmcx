@@ -31,7 +31,7 @@
 ---
 
 ### 🚩 ทีมและการเป็นผู้นำ (Team & Leadership)
-<img width="240" alt="BOT-R CTF Team Logo - ก่อตั้งโดย ณณริฐทร์ อินทอง (CVExxx)" src="https://github.com/user-attachments/assets/0a323e4f-bde8-4863-95f6-2e40baa5fa7f" />
+<img width="240" alt="BOT-R" src="https://github.com/user-attachments/assets/0a323e4f-bde8-4863-95f6-2e40baa5fa7f" />
 
 * **BOT-R CTF Team (Founder & Team Leader):** ผู้ก่อตั้งและหัวหน้าทีมแข่งขัน Capture The Flag (CTF) นำทีมเข้าร่วมการแข่งขันระดับประเทศและพัฒนาแพลตฟอร์มฝึกซ้อมด้านความปลอดภัยไซเบอร์อย่าง **The Last Hour LLM CTF** เพื่อสร้างพื้นที่เรียนรู้ร่วมกันในทีม
 
