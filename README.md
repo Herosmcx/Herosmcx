@@ -70,6 +70,8 @@
 * **การพิสูจน์หลักฐานทางการรักษาความมั่นคงปลอดภัยไซเบอร์ (Cybersecurity Forensics)** — ผ่านการอบรมร่วมกับสถาบันการจัดการปัญญาภิวัฒน์ (PIM) และกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (อว.)
 * **Basic Cybersecurity** — ผ่านการฝึกทักษะออนไลน์ (1.30 ชั่วโมง) โดย **กรมพัฒนาฝีมือแรงงาน กระทรวงแรงงาน** (29 เมษายน 2569)
 * **หลักสูตรการรักษาความปลอดภัยไซเบอร์สำหรับผู้ปฏิบัติงานด้านเทคโนโลยี (Cybersecurity Principle for Technology Practitioners) (CS100)** — ผ่านการฝึกอบรมตามมาตรฐานอาชีพและคุณวุฒิวิชาชีพ โดย **สถาบันคุณวุฒิวิชาชีพ (องค์การมหาชน) (TPQI)** และ **สำนักงานคณะกรรมการดิจิทัลเพื่อเศรษฐกิจและสังคมแห่งชาติ (BDE)** (26 พฤษภาคม 2569)
+* **Cybersecurity Assessment (Top 25% Ranking)** — สอบผ่านการวัดทักษะเชิงปฏิบัติการด้านความมั่นคงปลอดภัยไซเบอร์ในกลุ่มคะแนนสูงสุด **Top 25%** โดย **TestDome** (11 ธันวาคม 2569)
+* **SQL Injection Attacks** — สำเร็จการอบรมหลักสูตรเจาะลึกช่องโหว่และการโจมตีฐานข้อมูลด้วย SQL Injection โดย **CodeRed (EC-Council)** (11 ธันวาคม 2569)
 ---
 
 ### 💻 ทักษะและความเชี่ยวชาญ (Technical Skills)
@@ -152,6 +154,8 @@ A 13-year-old Thai cybersecurity researcher, security tool developer, and vulner
 * **Cybersecurity Forensics** — Completed digital forensics training jointly organized by Panyapiwat Institute of Management (PIM) and the Ministry of Higher Education, Science, Research and Innovation (MHESI).
 * **Basic Cybersecurity** — Completed online skills training (1.30 hours) certified by the **Department of Skill Development (DSD), Ministry of Labour, Thailand** (April 29, 2026).
 * **Cybersecurity Principle for Technology Practitioners (CS100)** — Completed competency-based training aligned with Thailand's National Occupational Standards, certified by the **Thailand Professional Qualification Institute (Public Organization) (TPQI)** and the **Office of the National Digital Economy and Society Commission (BDE)** (May 26, 2026).
+* **Cybersecurity Assessment (Ranking in the Top 25%)** — Passed work-sample cybersecurity skills assessment in the **Top 25%** globally, certified by **TestDome** (December 11, 2026).
+* **SQL Injection Attacks** — Completed specialized course on SQL Injection vulnerabilities and exploitation via **CodeRed (EC-Council)** (December 11, 2026).
 
 ---
 
