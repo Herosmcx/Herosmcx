@@ -202,6 +202,44 @@ A 13-year-old Thai cybersecurity researcher, security tool developer, and vulner
 * **Blue Team & Forensics:** Defensive Security, Network Traffic Analysis (`.pcap`), Data Recovery
 * **OSINT & Cryptography:** Open Source Intelligence, Geolocation, Encryption/Decryption
 
+### 🧰 Tools & Stack
+
+**Exploitation & Active Recon**
+- Burp Suite
+- OWASP ZAP
+- Metasploit Framework
+- Nmap
+- subfinder
+- httpx
+- ffuf
+- gobuster
+- sqlmap
+- jSQL Injection
+- wpscan
+- nikto
+- Netcat
+- OWASP-Lens *(Self-Developed Tool)*
+
+**Forensics, Steganography & Cryptography**
+- Wireshark
+- binwalk
+- foremost
+- exiftool
+- steghide
+- zsteg
+- CyberChef
+- Hydra
+- John the Ripper
+- Hashcat
+
+**OSINT & Environment**
+- Shodan
+- Censys
+- Sherlock
+- OSINT Framework
+- Google Dorking & GitHub Dorking
+- Kali Linux
+
 ---
 
 ### 📫 Contact & Online Presence
