@@ -81,13 +81,49 @@
 * **Blue Team & Forensics:** Defensive Security, Network Traffic Analysis (`.pcap`), Data Recovery
 * **OSINT & Cryptography:** Open Source Intelligence, Geolocation, Encryption/Decryption
 
+### 🧰 เครื่องมือและเทคโนโลยีที่ใช้งาน (Tools & Stack)
+
+**Exploitation & Active Recon**
+- Burp Suite
+- OWASP ZAP
+- Metasploit Framework
+- Nmap
+- subfinder
+- httpx
+- ffuf
+- gobuster
+- sqlmap
+- jSQL Injection
+- wpscan
+- nikto
+- Netcat
+- OWASP-Lens *(เครื่องมือที่พัฒนาเอง)*
+
+**Forensics, Steganography & Cryptography**
+- Wireshark
+- binwalk
+- foremost
+- exiftool
+- steghide
+- zsteg
+- CyberChef
+- Hydra
+- John the Ripper
+- Hashcat
+
+**OSINT & Environment**
+- Shodan
+- Censys
+- Sherlock
+- OSINT Framework
+- Google Dorking & GitHub Dorking
+- Kali Linux
 ---
 
 ### 📫 ข้อมูลติดต่อและตัวตนออนไลน์
 * **GitHub:** [@Herosmcx](https://github.com/Herosmcx)
 * **CTF Handle:** `CVExxx`
 * **Team:** BOT-R (Founder & Team Leader)
-
 
 ---
 ---
