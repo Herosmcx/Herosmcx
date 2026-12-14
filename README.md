@@ -179,19 +179,19 @@ A 13-year-old Thai cybersecurity researcher, security tool developer, and vulner
 * **Hack the Scammer CTF 2025** — Certificate of Participation (December 20, 2025)
 
 #### 🎓 Training & Workshop Certifications
-* **Discovery Piscine Cybersecurity (Level 7.77 / 7.77 — Max Level)** — Completed intensive hands-on cybersecurity training at **42 Bangkok (King Mongkut's Institute of Technology Ladkrabang - KMITL)** (December 6–8, 2026 / Certified December 9, 2026).
-* **Information System Readiness for the Quantum Era (2nd Executive Session)** — Completed awareness and strategic readiness training for post-quantum information systems (May 14, 2026).
-* **NCSA CTF Boot Camp & Cybersecurity Career Guidance (Online)** — Completed hands-on workshop organized by NCSA (April 25–26, 2026).
-* **Basic Cybersecurity** — Completed foundational cybersecurity training by NCSA (March 21, 2026).
-* **Beginner (Red Team)** — Completed introductory offensive security training by DropCTF (January 10, 2026).
-* **Cybersecurity 101** — Completed foundational cybersecurity course by Uncle Engineer (September 13, 2025).
-* **BU Open House 2025: “Cyber Warrior: Crack, Hack, and Secure”** — Participated in the cybersecurity workshop at Bangkok University (August 29–30, 2025).
-* **Introduction to Programming with Python** — Completed foundational Python programming course by Samsung (July 29, 2025).
-* **Cybersecurity Forensics** — Completed digital forensics training jointly organized by Panyapiwat Institute of Management (PIM) and the Ministry of Higher Education, Science, Research and Innovation (MHESI).
-* **Basic Cybersecurity** — Completed online skills training (1.30 hours) certified by the **Department of Skill Development (DSD), Ministry of Labour, Thailand** (April 29, 2026).
-* **Cybersecurity Principle for Technology Practitioners (CS100)** — Completed competency-based training aligned with Thailand's National Occupational Standards, certified by the **Thailand Professional Qualification Institute (Public Organization) (TPQI)** and the **Office of the National Digital Economy and Society Commission (BDE)** (May 26, 2026).
-* **Cybersecurity Assessment (Ranking in the Top 25%)** — Passed work-sample cybersecurity skills assessment in the **Top 25%** globally, certified by **TestDome** (December 11, 2026).
-* **SQL Injection Attacks** — Completed specialized course on SQL Injection vulnerabilities and exploitation via **CodeRed (EC-Council)** (December 11, 2026).
+- **Cybersecurity Assessment (Top 25% Ranking)** — Passed practical cybersecurity skills assessment in the **Top 25%** score bracket by **TestDome** (December 11, 2026)
+- **SQL Injection Attacks** — Completed in-depth course on database vulnerabilities and SQL injection attacks by **CodeRed (EC-Council)** (December 11, 2026)
+- **Discovery Piscine Cybersecurity (Level 7.77 / 7.77 — Max Level)** — Completed intensive hands-on cybersecurity workshop by **42 Bangkok (King Mongkut's Institute of Technology Ladkrabang - KMITL)** (December 6–8, 2026 / Certificate issued December 9, 2026)
+- **Cybersecurity Principle for Technology Practitioners (CS100)** — Completed occupational and professional qualification training by **Thailand Professional Qualification Institute (TPQI)** and **Office of the National Digital Economy and Society Commission (BDE)** (May 26, 2026)
+- **Information Systems Readiness for the Quantum Era (2nd Session for Executives)** — Completed awareness and readiness plan training for transitioning information systems into the quantum era (May 14, 2026)
+- **Basic Cybersecurity** — Completed online skills training (1.5 hours) by **Department of Skill Development, Ministry of Labour** (April 29, 2026)
+- **NCSA CTF Boot Camp & Cybersecurity Career Guidance (Online)** — Completed hands-on workshop by **National Cyber Security Agency (NCSA)** (April 25–26, 2026)
+- **Basic Cybersecurity** — Completed foundational cybersecurity training by **NCSA** (March 21, 2026)
+- **Beginner (Red Team)** — Completed introductory offensive security training by **DropCTF** (January 10, 2026)
+- **Cybersecurity 101** — Completed foundational cybersecurity training by **Uncle Engineer** (September 13, 2025)
+- **BU Open House 2025: “Cyber Warrior: Crack, Hack, and Secure”** — Attended cybersecurity workshop at **Bangkok University** (August 29–30, 2025)
+- **Introduction to Programming with Python** — Completed foundational Python programming training by **Samsung** (July 29, 2025)
+- **Cybersecurity Forensics** — Completed training in collaboration with **Panyapiwat Institute of Management (PIM)** and **Ministry of Higher Education, Science, Research and Innovation (MHESI)**
 
 ---
 
