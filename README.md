@@ -122,6 +122,7 @@
 
 ### 📫 ข้อมูลติดต่อและตัวตนออนไลน์
 * **GitHub:** [@Herosmcx](https://github.com/Herosmcx)
+* **Medium**  [@driveonly42](https://medium.com/@driveonly42)
 * **CTF Handle:** `CVExxx`
 * **Team:** BOT-R (Founder & Team Leader)
 
@@ -244,5 +245,6 @@ A 13-year-old Thai cybersecurity researcher, security tool developer, and vulner
 
 ### 📫 Contact & Online Presence
 * **GitHub:** [@Herosmcx](https://github.com/Herosmcx)
+* **Medium**  [@driveonly42](https://medium.com/@driveonly42)
 * **CTF Handle:** `CVExxx`
 * **Team:** BOT-R (Founder & Team Leader)
