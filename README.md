@@ -154,9 +154,9 @@ A 13-year-old Thai cybersecurity researcher, security tool developer, and vulner
 
 ### 🏆 Capture The Flag (CTF) Achievements
 * **DropCTF:** Ranked **7th** out of **10,028** players nationwide (competed under the handle `CVExxx`).
-* **WAN LAI CTF (by DropCTF):** Ranked **22nd** out of **156** teams (`competed as Team BOT-R`).
-* **ARCHA CTF:** Ranked **77th** out of **300** teams (`competed as Team BOT-R`).
-* **Hack the Scammer CTF 2025:** Ranked **320th** out of **900** teams (`competed as Team BOT-R`).
+* **WAN LAI CTF (by DropCTF):** Ranked **22nd** out of **314** teams (`competed as Team BOT-R`).
+* **ARCHA CTF:** Ranked **77th** out of **244** teams (`competed as Team BOT-R`).
+* **Hack the Scammer CTF 2025:** Ranked **320th** out of **958** teams (`competed as Team BOT-R`).
 * **Thailand Cyber Top Talent 2026 (Junior Category):** Competed in the national qualifier round (1 of 484 high school teams nationwide), organized by the National Cyber Security Agency (NCSA) (`competed as Team BOT-R`).
 * **BSides Algiers 2026 (No AI):** Placed 136th out of 288 teams (`competed as Team BOT-R`).
 * **ASEAN StarQuest CTF:** Placed 334th out of 1,156 participants across 11 countries (`competed as nanarit.i`)
